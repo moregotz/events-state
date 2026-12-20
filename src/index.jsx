@@ -41,7 +41,7 @@ function ProjectList({ projects }) {
         <div className="project-list">
             {projects.map(project => (
                 <div key={project.id} className="project-card">
-                    <img src={project.src} alt="project" />
+                    <img src={project.src} alt="image" />
                 </div>
             ))}
         </div>
