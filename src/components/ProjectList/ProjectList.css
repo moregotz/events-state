@@ -1,0 +1,15 @@
+.project-list {
+    column-count: 3;
+    column-gap: 15px;
+}
+
+.project-card {
+    break-inside: avoid;
+    margin-bottom: 15px;
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
